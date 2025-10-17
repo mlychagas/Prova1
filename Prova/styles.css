@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background-color: red;
+    background-color: black;
     color: #f8f8f2;
     line-height: 1.6;
     min-height: 100vh;
@@ -28,7 +28,7 @@ body {
 h1 {
     margin-bottom: 20px;
     font-size: 24px;
-    color: yellow;
+    color: royalblue;
     font-weight: bold;
 }
 
@@ -68,7 +68,7 @@ h1 {
 
 /* Botão principal - Adicionar/Atualizar */
 #btn-save {
-    background-color: brown;
+    background-color: green;
     color: #282a36;
 }
 
@@ -131,7 +131,7 @@ h1 {
 .item-actions button {
     margin-left: 5px;
     padding: 8px 12px;
-    font-size: 214px;
+    font-size: 14px;
     cursor: pointer;
     border: none;
     border-radius: 5px;

@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Reseta o formulário quando o botão de cancelar é clicado
-    btnCancel.addEventListener('clique', resetForm);
+    btnCancel.addEventListener('click', resetForm);
 
     // Função para carregar e exibir os itens da API
     function loadItems() {
@@ -35,14 +35,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Função que cria a interface do item e adiciona à lista
     function addItemToList(item) {
         const li = document.createElement('li'); // Cria um novo elemento de lista
-        li.innerHTML = `<span class="item-name">${item.nome}</span>
+        li.innerHTML = `<span class="item-name">${item.name}</span>
                         <div class="item-actions">
                             <button class="btn-edit">Editar</button>
                             <button class="btn-delete">Excluir</button>
                         </div>`;
         // Eventos dos botões de editar e excluir
         li.querySelector('.btn-edit').addEventListener('click', () => editItem(item));
-        li.querySelector('.btn-delete').addEventListener('click', () => deleteItem(item.Id));
+        li.querySelector('.btn-delete').addEventListener('click', () => deleteItem(item.id));
         itemList.appendChild(li); // Adiciona o item na lista
     }
 
@@ -61,13 +61,13 @@ document.addEventListener('DOMContentLoaded', () => {
         .catch(console.error); // Exibe o erro no console
     }
 
-    // Função que preenche o formulário para edição do item
-    // function editItem(item) {
-    //     itemIdInput.value = item.id; // Preenche o ID do item
-    //     itemNameInput.value = item.name; // Preenche o nome do item
-    //     btnSave.textContent = 'Atualizar Item'; // Altera o texto do botão para "Atualizar"
-    //     btnCancel.classList.remove('hidden'); // Mostra o botão de cancelar
-    // }
+    
+    function editItem(item) {
+        itemIdInput.value = item.id; // Preenche o ID do item
+        itemNameInput.value = item.name; // Preenche o nome do item
+        btnSave.textContent = 'Atualizar Item'; // Altera o texto do botão para "Atualizar"
+        btnCancel.classList.remove('hidden'); // Mostra o botão de cancelar
+    }
 
     // Função para atualizar um item via PUT
     function updateItem(id, name) {
@@ -89,7 +89,6 @@ document.addEventListener('DOMContentLoaded', () => {
             fetch(`${apiUrl}/${id}`, { method: 'DELETE' }) // Requisição DELETE
                 .then(() => loadItems()) // Recarrega a lista após a exclusão
                 .catch(console.error); // Exibe o erro no console
-                Faz o pix ae
         }
     }
 
