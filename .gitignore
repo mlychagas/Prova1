@@ -13,6 +13,3 @@ Thumbs.db
 *.temp
 *.log
 
-# A pasta Prova/ e seus arquivos serão incluídos no Git
-# (não precisa especificar, pois o Git inclui tudo por padrão,
-# exceto o que está listado neste arquivo)
